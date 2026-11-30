@@ -1,0 +1,27 @@
+tenure_week,reps,leads,share_worked_within_a_day
+1,Not trained,565,0.177
+2,Not trained,611,0.227
+3,Not trained,576,0.266
+4,Not trained,565,0.276
+5,Not trained,594,0.3
+6,Not trained,606,0.343
+7,Not trained,584,0.353
+8,Not trained,602,0.349
+9,Not trained,636,0.357
+10,Not trained,603,0.358
+11,Not trained,593,0.373
+12,Not trained,612,0.422
+13,Not trained,612,0.399
+1,Trained,140,0.407
+2,Trained,125,0.52
+3,Trained,149,0.416
+4,Trained,162,0.549
+5,Trained,172,0.552
+6,Trained,151,0.576
+7,Trained,154,0.617
+8,Trained,164,0.585
+9,Trained,149,0.564
+10,Trained,136,0.603
+11,Trained,139,0.64
+12,Trained,140,0.65
+13,Trained,188,0.638

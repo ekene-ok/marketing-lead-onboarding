@@ -1,0 +1,5 @@
+wave,hired_after_launch,reps,share_worked_within_a_day,share_never_worked,opportunities_per_100_leads,share_disqualified_no_reason
+1,False,46,0.346,0.27,8.01,0.38
+1,True,26,0.566,0.153,11.13,0.105
+2,False,41,0.31,0.295,7.76,0.372
+2,True,13,0.307,0.276,7.09,0.396

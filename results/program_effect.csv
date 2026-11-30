@@ -1,0 +1,4 @@
+outcome,effect,low,high,simple_trained_vs_untrained
+Worked within a day,0.2235,0.0984,0.3477,0.2399
+Never worked,-0.0974,-0.1859,-0.0077,-0.1281
+Opportunities per 100 leads,3.7879,1.1214,6.4289,3.3385
