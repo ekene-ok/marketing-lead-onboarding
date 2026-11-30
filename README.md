@@ -93,6 +93,12 @@ Knowledge check scores (trained reps only): 9 or 10 (16 reps) worked 57% of lead
 
 `src/run_analysis.py` runs them, then writes `results/program_effect.csv` and `results/headline_numbers.csv`.
 
+### Where the planted effects come from
+
+- Speed matters in published research too: in a Harvard Business Review audit of 2,241 US companies, firms that tried to reach a lead within an hour were nearly seven times as likely to qualify it as firms that tried an hour later (Oldroyd, McElheran and Elkington, "The Short Life of Online Sales Leads", 2011)
+- Real Olist leads in the [lead leakage project](https://github.com/ekene-ok/marketing-lead-leakage/tree/main/real_data) show the same pattern: 55% of won deals closed within two weeks of first contact
+- No public data tracks new reps before and after training, so the program effect itself is planted, and sized below what the research would suggest
+
 ### What would change the answer
 
 - Teams were not chosen at random for wave 1. If wave 1 directors also changed something else in April, part of the effect is theirs
